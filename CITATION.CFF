@@ -1,1 +1,20 @@
 
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+type: software
+title: "Structurable: Lean 4 Formalization of the Algebraic and Geometric Classification of Structurable Algebras"
+authors:
+  - family-names: "Eraliyeva"
+    given-names: "Maqpal"
+  - family-names: "Kaygorodov"
+    given-names: "Ivan"
+repository-code: "https://github.com/eraliyeva-kaygorodov/Structurable"
+abstract: "Lean 4 formalization, axiom audit, Allison-Kantor construction data, and degeneration proofs accompanying the paper 'The algebraic and geometric classification of structurable algebras'."
+keywords:
+  - lean4
+  - mathlib
+  - formal-verification
+  - structurable-algebras
+  - nonassociative-algebras
+  - abstract-algebra
+  - degenerations
